@@ -27,15 +27,26 @@ increaseBtn.addEventListener("click", function () {
     count = count + 1;
      counter.textContent = count;
    updateColor();
+   }else{
+    console.log("limite atteint");
+    
    }
 
 })
 
 
 decreaseBtn.addEventListener("click", function() {
-    count = count - 1
+    
+    if (count > -10) {
+       count = count - 1
     counter.textContent=  count
-     updateColor();
+     updateColor();  
+    }
+
+    if (count <= -10) {
+        console.log("Limite minimale atteinte !");
+    }
+   
 })
 
 
@@ -49,10 +60,28 @@ resetBtn.addEventListener("click", function () {
 const increaseFiveBtn = document.getElementById("increase-five");
 
 increaseFiveBtn.addEventListener("click", function() {
-    count = count + 5;
+    if (count + 5 <= 10) {
+        count = count + 5;
     counter.textContent = count;
     updateColor();
+    }else{
+        console.log("Impossible de dépasser 10 !");
+    }
 });
+
+
+const decreaseFiveBtn = document.getElementById("decrease-five");
+
+decreaseFiveBtn.addEventListener("click", function () {
+    if (count - 5 >= -10) {
+    count = count - 5
+    counter.textContent= count;
+    updateColor(); 
+    }else{
+        console.log("Impossible de descendre en dessous de -10 !");
+    }
+   
+})
 
 
 

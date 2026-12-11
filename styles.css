@@ -112,3 +112,14 @@ button {
     background-color: aqua;
     cursor: pointer;
 }
+
+#decrease-five{
+    margin-bottom: 10px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+    background-color: gold;
+    cursor: pointer;
+}
